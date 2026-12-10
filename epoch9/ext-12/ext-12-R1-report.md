@@ -2,22 +2,20 @@ Epoch and node name: epoch 9, ext-12
 
 Public pool address: `-1:16324b18f105d73e5c791984c055269a45405bb799d5950b168024a32063e22f`
 
-Term and election: Term 2; election ID `1796601600`. Local elections journal observed ext-12 participation during 2026-12-06 12:00:52–21:59:32 UTC.
+Election ID and observed UTC interval: `1796515200`; exact observation interval was not retained (NOT CAPTURED).
 
-Stake acceptance: PASS — Elector confirmed the stake to the pool at 2026-12-06 12:00:13Z; lt `274070000007`; transaction hash `7xMX8jALflKyBxbg4I6qULmbUNRTef5HCgfmUfD+VAQ=`.
+Pre-election head, wallet balance, free disk, memory and restarts: NOT RUN — no contemporaneous term-1 pre-election snapshot or restart record was retained.
 
-Handover and membership: PASS — handover key block `270828`; root `cxayge0QNAf+5ODggQjmMqtVEmSi1xt85RIcmFqiE+0=`; ext-12 was in the validator set.
+Stake acceptance (result and public receipt or coordinator reference): PASS — Elector confirmed the stake to the pool at 2026-12-05 12:00:12Z; lt `107711000007`; transaction hash `uo64m1rYY9a2c12kGMg/epHrq5APdlIWGpWkeBijgyY=`.
 
-Previous stake recovery: PASS — term-1 stake recovery of `10352.788203896 TOS` from the Elector at 2026-12-07 12:00:13Z; lt `432908000009`; transaction hash `gjrH+j7Pn5PQ8oI4ov/I6btZBIctVP6NNVjUeiwmM9M=`.
+Handover (result, key-block ID, active term and membership): PASS — key block `189446`; root hash `+GAB8noaHMWMpQ6J3nqaD3GAk/e8r3+NolTv0FRYeQM=`; ext-12 was in the term-1 validator set.
 
-Pre-election head and wallet balance: NOT RUN — cycle-specific values were not captured at the time.
+Previous stake recovery (result and receipt, if due): NOT DUE — this is the first reported term.
 
-Host snapshot: NOT RUN — no contemporaneous pre-election disk and memory snapshot was captured for this term.
+Read check (UTC, successes/20, median/p95, first and last heads): NOT RUN — no term-1 20-request read-check results were retained.
 
-Read check (20 requests): NOT RUN — the approved observer endpoints `127.0.0.1:48081` and `127.0.0.1:48083` were not listening during the follow-up check on 2026-12-10; the validator's separate local RPC endpoint is not a substitute for this prescribed check.
+Coordinated load window (if any, host observations before and after): NOT RUN — no coordinated load window was recorded.
 
-Coordinated load window: NOT RUN — no coordinated load window was recorded.
+Incident or unresolved item: No term-1-specific incident evidence was retained; pre-election host snapshot and observation interval remain NOT CAPTURED.
 
-Incident or unresolved item: A graceful validator stop and restart was recorded at approximately 2026-12-06 09:59 UTC. Shutdown completed successfully; no crash evidence was identified.
-
-Term-specific clock evidence: NOT RUN — no clock-check output with UTC timestamp was captured during the term-2 window.
+Clock (check-clock.py line and its UTC time): NOT RUN — no contemporaneous term-1 clock-check output with UTC timestamp was retained.
