@@ -19,7 +19,7 @@ recovery statements agree with the chain. Terms: 1 = 2026-12-06, 2 = 2026-12-07,
 | ext-11 | | | | |
 | ext-12 | | | | |
 | ext-13 | consistent | consistent | consistent | |
-| ext-14 | consistent | consistent | consistent | |
+| ext-14 | consistent | consistent | consistent | consistent |
 | ext-15 | | | | |
 | ext-16 | consistent | consistent | consistent | |
 | ext-17 | | | | |
