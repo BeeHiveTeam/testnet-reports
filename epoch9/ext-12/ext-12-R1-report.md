@@ -2,20 +2,22 @@ Epoch and node name: epoch 9, ext-12
 
 Public pool address: `-1:16324b18f105d73e5c791984c055269a45405bb799d5950b168024a32063e22f`
 
-Election ID and observed UTC interval: `1796601600`; 2026-12-06 12:00:52–21:59:32 UTC. Local elections journal confirms ext-12 participation and repeated Elector observation of the stake.
+Term and election: Term 2; election ID `1796601600`. Local elections journal observed ext-12 participation during 2026-12-06 12:00:52–21:59:32 UTC.
 
-Pre-election head, wallet balance, free disk, memory and restarts: PENDING — pre-election head and wallet balance were not captured. A graceful validator stop and restart was recorded at approximately 2026-12-06 09:59 UTC.
+Stake acceptance: PASS — Elector confirmed the stake to the pool at 2026-12-06 12:00:13Z; lt `274070000007`; transaction hash `7xMX8jALflKyBxbg4I6qULmbUNRTef5HCgfmUfD+VAQ=`.
 
-Stake acceptance (result and public receipt or coordinator reference): PENDING — local elections journal repeatedly reports `stake found in elector` for `10002.1788215 TOS`, with sender address matching the ext-12 public pool address. Final acceptance receipt or coordinator reference has not been verified.
+Handover and membership: PASS — handover key block `270828`; root `cxayge0QNAf+5ODggQjmMqtVEmSi1xt85RIcmFqiE+0=`; ext-12 was in the validator set.
 
-Handover (result, key-block ID, active term and membership): PENDING — final validator membership, key-block ID and active term have not been independently verified.
+Previous stake recovery: PASS — term-1 stake recovery of `10352.788203896 TOS` from the Elector at 2026-12-07 12:00:13Z; lt `432908000009`; transaction hash `gjrH+j7Pn5PQ8oI4ov/I6btZBIctVP6NNVjUeiwmM9M=`.
 
-Previous stake recovery (result and receipt, if due): PENDING — recovery status and receipt have not been verified.
+Pre-election head and wallet balance: NOT RUN — cycle-specific values were not captured at the time.
 
-Read check (UTC, successes/20, median/p95, first and last heads): PENDING — cycle-specific read check has not been assembled.
+Host snapshot: NOT RUN — no contemporaneous pre-election disk and memory snapshot was captured for this term.
 
-Coordinated load window (if any, host observations before and after): NOT RUN — no coordinated load window recorded.
+Read check (20 requests): NOT RUN — the approved observer endpoints `127.0.0.1:48081` and `127.0.0.1:48083` were not listening during the follow-up check on 2026-12-10; the validator's separate local RPC endpoint is not a substitute for this prescribed check.
 
-Incident or unresolved item: Maintenance — the validator underwent a graceful stop and restart at approximately 2026-12-06 09:59 UTC. Shutdown completed successfully; no crash evidence was identified. Final stake acceptance and handover remain unverified.
+Coordinated load window: NOT RUN — no coordinated load window was recorded.
 
-Clock (check-clock.py line and its UTC time): PENDING — cycle-specific clock evidence has not been collected.
+Incident or unresolved item: A graceful validator stop and restart was recorded at approximately 2026-12-06 09:59 UTC. Shutdown completed successfully; no crash evidence was identified.
+
+Term-specific clock evidence: NOT RUN — no clock-check output with UTC timestamp was captured during the term-2 window.
