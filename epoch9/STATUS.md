@@ -24,7 +24,7 @@ recovery statements agree with the chain. Terms: 1 = 2026-12-06, 2 = 2026-12-07,
 | ext-15 | | | | | |
 | ext-16 | consistent | consistent | consistent | consistent (not in the set: excused host move) | consistent |
 | ext-17 | | | | | |
-| ext-18 | consistent | consistent | | | |
+| ext-18 | consistent | consistent | consistent | consistent | consistent |
 | ext-20 | consistent | consistent | consistent | consistent | |
 
 The reports of ext-03, ext-05, ext-06 and ext-18 were sent by direct message before this repository
