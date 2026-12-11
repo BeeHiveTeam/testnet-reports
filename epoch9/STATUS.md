@@ -2,29 +2,30 @@
 
 Kept by the coordinator. "Consistent" means the report's stake, handover and
 recovery statements agree with the chain. Terms: 1 = 2026-12-06, 2 = 2026-12-07,
-3 = 2026-12-08, 4 = 2026-12-09 (UTC, each from 00:00).
+3 = 2026-12-08, 4 = 2026-12-09,
+5 = 2026-12-10 (UTC, each from 00:00).
 
-| Seat | R1 (term 1) | R2 (term 2) | R3 (term 3) | R4 (term 4) |
-| --- | --- | --- | --- | --- |
-| ext-01 | | | | |
-| ext-02 | | | | |
-| ext-03 | consistent | consistent | consistent | consistent |
-| ext-04 | consistent | consistent | consistent | consistent |
-| ext-05 | consistent | consistent | consistent | |
-| ext-06 | consistent | consistent | | consistent |
-| ext-07 | | | | |
-| ext-08 | consistent | consistent | consistent | consistent |
-| ext-09 | consistent | consistent | consistent | |
-| ext-10 | consistent | consistent | | |
-| ext-11 | | | | |
-| ext-12 | consistent | consistent | consistent | |
-| ext-13 | consistent | consistent | consistent | consistent |
-| ext-14 | consistent | consistent | consistent | consistent |
-| ext-15 | | | | |
-| ext-16 | consistent | consistent | consistent | consistent (not in the set: excused host move) |
-| ext-17 | | | | |
-| ext-18 | consistent | consistent | | |
-| ext-20 | consistent | consistent | consistent | consistent |
+| Seat | R1 (term 1) | R2 (term 2) | R3 (term 3) | R4 (term 4) | R5 (term 5) |
+| --- | --- | --- | --- | --- | --- |
+| ext-01 | | | | | |
+| ext-02 | | | | | |
+| ext-03 | consistent | consistent | consistent | consistent | |
+| ext-04 | consistent | consistent | consistent | consistent | |
+| ext-05 | consistent | consistent | consistent | | |
+| ext-06 | consistent | consistent | | consistent | |
+| ext-07 | | | | | |
+| ext-08 | consistent | consistent | consistent | consistent | |
+| ext-09 | consistent | consistent | consistent | | |
+| ext-10 | consistent | consistent | | | |
+| ext-11 | | | | | |
+| ext-12 | consistent | consistent | consistent | | |
+| ext-13 | consistent | consistent | consistent | consistent | |
+| ext-14 | consistent | consistent | consistent | consistent | |
+| ext-15 | | | | | |
+| ext-16 | consistent | consistent | consistent | consistent (not in the set: excused host move) | consistent |
+| ext-17 | | | | | |
+| ext-18 | consistent | consistent | | | |
+| ext-20 | consistent | consistent | consistent | consistent | |
 
 The reports of ext-03, ext-05, ext-06 and ext-18 were sent by direct message before this repository
 existed and were filed here by the coordinator. They count as submitted.
