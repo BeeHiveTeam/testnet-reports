@@ -1,0 +1,11 @@
+Epoch and node name: epoch 9, ext-08 (NLZ), term 6.
+Public pool address: -1:e9c210dbf288f9c7d5c0648f69596b5aeaff6f40f064e8fa67a2c684bc370465
+Election ID and observed UTC interval: 1796947200, Dec 10 12:00–22:00 UTC. Term 6: Dec 11 00:00 to Dec 12 00:00 UTC. Next election: 1797033600.
+Pre-election head, wallet balance, free disk, memory and restarts: Dec 11 11:52:04 UTC: head 821997, wallet 34.198877006 TOS, pool 2045.007106489 TOS, free disk 315 GiB, available RAM 56 GiB, database 62 GiB. Both services active. Restart counters unchanged (0/1).
+Stake acceptance (result and public receipt or coordinator reference): PASS. Term-6 stake confirmed in PR #36, LT 1010454000007. Term-7 stake of 10002.1788215 TOS observed in the Elector on Dec 11 at 12:01:35 UTC.
+Handover (result, key-block ID, active term and membership): PASS. Term-6 membership confirmed in PR #36, key block 751969. Term-7 key block 890409, root hash 427F12F23E94DB6C54E51F31D4F8DCE4A12B5F312FA1CD611252F36109759D6B. Both chains signed candidates, notarize and finalize votes in catchain 2432 after handover. Coordinator membership verification pending.
+Previous stake recovery (result and receipt, if due): Term-4 recovery confirmed in PR #36, LT 1010365000007. PENDING term-5 receipt: recovery request for 10637.597329736 TOS sent Dec 11 at 12:00:15 UTC.
+Read check (UTC, successes/20, median/p95, first and last heads): PASS. PRE Dec 11 23:52:00 UTC: 20/20, 1.08/1.43 ms, heads 889590 -> 889624. POST Dec 12 00:08:02 UTC: 20/20, 0.97/1.62 ms, heads 891281 -> 891316. No backward movement.
+Coordinated load window (if any, host observations before and after): NOT RUN; no coordinated load window recorded.
+Incident or unresolved item: No new service restarts observed. PRE/POST handshake timeouts: 2634/2536; stream size limit errors: 0/22 (retained log windows, not daily totals). UDP buffer error counters unchanged across handover; QUIC socket drops 0. Dec 12 14:25 UTC follow-up: 1744 handshake timeouts, zero stream size limit errors, both chains signing.
+Clock (check-clock.py line and its UTC time): 2026-12-11T11:52:04Z — clock ok: ntpd with 1 selected source, offset -0.015 ms (local minus NTP, limit 100 ms), NTPSynchronized=yes. PRE: +0.295 ms; POST: +0.481 ms. Synchronized throughout all three checks.
