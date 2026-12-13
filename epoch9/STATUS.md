@@ -9,8 +9,8 @@ recovery statements agree with the chain. Terms: 1 = 2026-12-06, 2 = 2026-12-07,
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | ext-01 | | | | | | | |
 | ext-02 | | | | | | | |
-| ext-03 | consistent | consistent | consistent | consistent | consistent | consistent | |
-| ext-04 | consistent | consistent | consistent | consistent | consistent | consistent | |
+| ext-03 | consistent | consistent | consistent | consistent | consistent | consistent | consistent |
+| ext-04 | consistent | consistent | consistent | consistent | consistent | consistent | consistent |
 | ext-05 | consistent | consistent | consistent | consistent | consistent | | |
 | ext-06 | consistent | consistent | consistent | consistent | consistent | consistent | |
 | ext-07 | consistent | consistent | | | | | |
@@ -19,8 +19,8 @@ recovery statements agree with the chain. Terms: 1 = 2026-12-06, 2 = 2026-12-07,
 | ext-10 | consistent | consistent | | | consistent | | |
 | ext-11 | | | | | | | |
 | ext-12 | consistent | consistent | consistent | | | | |
-| ext-13 | consistent | consistent | consistent | consistent | consistent | consistent | |
-| ext-14 | consistent | consistent | consistent | consistent | consistent | consistent | |
+| ext-13 | consistent | consistent | consistent | consistent | consistent | consistent | consistent |
+| ext-14 | consistent | consistent | consistent | consistent | consistent | consistent | consistent |
 | ext-15 | | | | | | | |
 | ext-16 | consistent | consistent | consistent | consistent (not in the set: excused host move) | consistent | consistent | consistent |
 | ext-17 | | | | | | | |
