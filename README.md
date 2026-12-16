@@ -26,6 +26,17 @@ check. The lines are the ones in the
 [test plan](https://github.com/tosnetwork/tos-ops/blob/main/testnet/ANNOUNCEMENT-20261205.md#send-one-report-per-observed-cycle),
 plus the clock line.
 
+[EXAMPLE.md](EXAMPLE.md) shows two filled-in reports. Three rules the check
+enforces:
+
+- every template line stays, with its value on the same line after the colon;
+- the pool address is written as `-1:` followed by its 64 hex digits;
+- a line you cannot fill says `NOT RUN` and the reason (for example
+  `NOT RUN: none due in the first term`). It is never left empty.
+
+Identify your validator by its node name (`ext-NN`), which is public. The host
+name of your server is not, and stays out of the report.
+
 ## How to submit
 
 In the browser, no git needed:
