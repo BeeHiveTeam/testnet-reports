@@ -8,7 +8,7 @@ recovery statements agree with the chain. Terms: 1 = 2026-12-06, 2 = 2026-12-07,
 | Seat | R1 (term 1) | R2 (term 2) | R3 (term 3) | R4 (term 4) | R5 (term 5) | R6 (term 6) | R7 (term 7) | R8 (term 8) | R9 (term 9) | R10 (term 10) | R11 (term 11) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ext-01 | | | | | | | | | | | |
-| ext-02 | | | | | | | | | | | |
+| ext-02 | | | | | | | | | | | consistent |
 | ext-03 | consistent | consistent | consistent | consistent | consistent | consistent | consistent | consistent | consistent | consistent | consistent |
 | ext-04 | consistent | consistent | consistent | consistent | consistent | consistent | consistent | consistent | consistent | consistent | consistent |
 | ext-05 | consistent | consistent | consistent | consistent | consistent | consistent | consistent | consistent | consistent | consistent | |
