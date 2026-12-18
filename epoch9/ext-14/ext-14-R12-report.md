@@ -1,0 +1,15 @@
+Epoch and node name: epoch 9 (term 12) / ext-14
+Public pool address: -1:f1d12e96a11c00cf3c03b03e7dcf5083efa5182bfa4860623a76f7c1ea19f186
+Election ID and observed UTC interval: 1797465600; election window 2026-12-16 12:00–22:00Z; term 12 from 2026-12-17 00:00Z to 2026-12-18 00:00Z; observed 2026-12-16 11:45Z to 2026-12-18 00:30Z
+Pre-election head, wallet balance, free disk, memory and restarts: 2026-12-16 11:45Z, before the term-12 election: both services active, NRestarts=0, validator memory 3.5 GB (MemoryCurrent=3509411840), free disk 254G of 881G (host-wide), validator data 69G
+Stake acceptance (result and public receipt or coordinator reference): PASS: 2026-12-16 12:00:52Z, pool sent 10003.1788215 TOS to the Elector, tx PSRTIi3NdIRmQzMlrP2+n6trpAJHtVCX9GB7zoBT2q8= (lt 2271652000003); Elector confirmation 1 TOS, tx X2OQWIwWfiuik/us19rFeLlARuRjgCtphyAUQgmILCw= (lt 2271652000007)
+Handover (result, key-block ID, active term and membership): PASS: term-12 key block 1670762, 2026-12-17 00:00:00Z, root hash f9n9QTi1fnkO1gAmIY1kJ5kmWueavbZpC0zsrQdXEP8=; pool in the term-12 set: confirmed in the coordinator's review of our R11 (PR #89, 2026-12-17), which has ext-14 in the term-12 set of 18 validators. Term 12 ended at the next handover at 2026-12-18 00:00Z; our local head advanced through it (read checks below)
+Previous stake recovery (result and receipt, if due): PASS, term-11 stake, details below
+  - Recovery requested 2026-12-17 12:00:17Z (pool sent 0.196219 TOS to the Elector, tx o6pixJg+UN0RoKV/pIO/qga+UuhW7FyzSytI2xdxjpM=, lt 2484393000003).
+  - The Elector paid the pool 10610.297054939 TOS in the same block, tx 2JSEeIatZ+Coi636NePS03e3Mh5ALk//g4XfDzudd1I= (lt 2484393000007): the 10002.1788215 TOS accepted term-11 stake, the 0.196219 TOS request returned, and 607.922014439 TOS reward. No wallet reconfiguration.
+Read check (UTC, successes/20, median/p95, first and last heads): PASS, before and after the 2026-12-18 00:00Z handover at the end of term 12
+  - 2026-12-17T23:30:02Z: 20/20, median 0.9 ms, p95 1.3 ms, head 1838745 -> 1838785, never moved backward
+  - 2026-12-18T00:30:01Z: 20/20, median 0.9 ms, p95 1.7 ms, head 1845991 -> 1846029, never moved backward
+Coordinated load window (if any, host observations before and after): none: no load window was announced to operators for term 12 (2026-12-17)
+Incident or unresolved item: no service restart during term 12 (both units NRestarts=0; validator active since 2026-12-07 22:07:18Z, election task since 2026-12-05 06:10:07Z). The election task logged "all chain-rpc endpoints failed" 78 times during term 12 (host syslog), first at 2026-12-17T00:34:47Z and last at 23:23:27Z (75 in term 11); no other ERROR lines were logged by the election task. No election step failed: the term-11 recovery and the next stake both went through at 12:00Z on 2026-12-17.
+Clock (check-clock.py line and its UTC time): clock ok: ntpd with 1 selected source, offset -0.135 ms (local minus NTP, limit 100 ms), NTPSynchronized=yes (checked 2026-12-18 07:39Z)
