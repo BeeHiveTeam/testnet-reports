@@ -23,7 +23,7 @@ recovery statements agree with the chain. Terms: 1 = 2026-12-06, 2 = 2026-12-07,
 | ext-14 | consistent | consistent | consistent | consistent | consistent | consistent | consistent | consistent | consistent | consistent | consistent | consistent |
 | ext-15 | | | | | | | | | | | | |
 | ext-16 | consistent | consistent | consistent | consistent (not in the set: excused host move) | consistent | consistent | consistent | consistent | consistent | consistent | consistent | consistent |
-| ext-17 | | | | | | | | | | | | |
+| ext-17 | consistent (no read check or clock line) | consistent (no read check or clock line) | consistent (no read check or clock line) | | | | | | | | consistent (no read check or clock line) | |
 | ext-18 | consistent | consistent | consistent | consistent | consistent | consistent | consistent | consistent | consistent | consistent | consistent | consistent |
 | ext-20 | consistent | consistent | consistent | consistent | | | | | | | | |
 
