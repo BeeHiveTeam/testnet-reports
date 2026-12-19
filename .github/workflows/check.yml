@@ -33,11 +33,12 @@ jobs:
         if: github.event_name == 'pull_request'
         env:
           ASSOCIATION: ${{ github.event.pull_request.author_association }}
+          AUTHOR: ${{ github.event.pull_request.user.login }}
         run: |
           git -C pr diff --name-only --no-renames -z HEAD^1 HEAD > "$RUNNER_TEMP/changed"
           case "$ASSOCIATION" in
             OWNER|MEMBER|COLLABORATOR)
               python3 -I tools/check_reports.py --root pr ;;
             *)
-              python3 -I tools/check_reports.py --root pr --changed "$RUNNER_TEMP/changed" ;;
+              python3 -I tools/check_reports.py --root pr --changed "$RUNNER_TEMP/changed" --author "$AUTHOR" ;;
           esac

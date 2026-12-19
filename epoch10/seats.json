@@ -1,0 +1,66 @@
+{
+  "epoch": 10,
+  "note": "Seats of the December 21, 2026 public testnet and the GitHub account each seat's registration bundle is taken from: the account that filed the seat's Epoch 9 reports, or the one its operator named on Discord. null: no account on record yet.",
+  "seats": {
+    "ext-01": {
+      "operator_label": "2nh",
+      "github": null
+    },
+    "ext-02": {
+      "operator_label": "jackieluong",
+      "github": "tuanlga"
+    },
+    "ext-03": {
+      "operator_label": "luctatio",
+      "github": "Leonardiae"
+    },
+    "ext-04": {
+      "operator_label": "utsa",
+      "github": "lesnikutsa"
+    },
+    "ext-05": {
+      "operator_label": "anode-team",
+      "github": "Voynitskiy"
+    },
+    "ext-06": {
+      "operator_label": "stingray",
+      "github": "MikhailRadusha"
+    },
+    "ext-07": {
+      "operator_label": "incentivedorg",
+      "github": "incentivedorg"
+    },
+    "ext-09": {
+      "operator_label": "heronodevietnamese",
+      "github": "heronodevietnamese"
+    },
+    "ext-10": {
+      "operator_label": "meduza",
+      "github": "VeronaLa"
+    },
+    "ext-11": {
+      "operator_label": "nodeinvite",
+      "github": null
+    },
+    "ext-12": {
+      "operator_label": "lazypenguin",
+      "github": "shpeht"
+    },
+    "ext-13": {
+      "operator_label": "encipher",
+      "github": "encipher88"
+    },
+    "ext-16": {
+      "operator_label": "khunchan",
+      "github": "khunchan"
+    },
+    "ext-18": {
+      "operator_label": "beehiveteam",
+      "github": "BeeHiveTeam"
+    },
+    "ext-21": {
+      "operator_label": "nodesafe",
+      "github": null
+    }
+  }
+}

@@ -1,4 +1,4 @@
-# TOS public testnet: operator cycle reports
+# TOS public testnet: operator cycle reports and registration bundles
 
 Validator operators of the TOS public testnet file their cycle reports here, one
 file per seat and term. The coordinator checks each report against the chain and
@@ -51,11 +51,45 @@ Or with git: fork, add the file, push, open a pull request against `main`.
 One pull request holds the reports of one seat. Reports for several terms of the
 same seat may go together.
 
+## Epoch 10 registration bundles
+
+Operators with a seat in the December 21, 2026 round submit their registration
+bundle here, by pull request. This replaces sending the file by direct message.
+
+1. Build the bundle on your host as the setup instructions say. It is one file,
+   `bundle-ext-NN.tar` (later `bundle-ext-NN-final.tar`), about 20 KB.
+2. Add it as `epoch10/ext-NN/bundle-ext-NN.tar`, with your own node name, and open
+   a pull request against `main`. In the browser: **Add file → Upload files**
+   inside `epoch10/ext-NN/` (type the path once with **Create new file** if the
+   directory does not exist yet), then **Propose changes → Create pull request**.
+3. Put the output of `sha256sum bundle-ext-NN.tar` in the pull request
+   description.
+
+The pull request must come from the GitHub account on record for your seat in
+[epoch10/seats.json](epoch10/seats.json): the account that filed your Epoch 9
+reports. If your seat shows `null` there, post your GitHub username in the
+validators channel on Discord, from the Discord account you applied with, and
+wait for the coordinator to record it.
+
+The coordinator runs the intake on the file and answers in the pull request:
+accepted, or what to fix. For a correction, add the new file to the same pull
+request (same name). The time of the commit that carries the accepted file is
+the submission time; the deadlines are in the setup instructions.
+
+**The bundle becomes public.** It holds your node name and label, the preflight
+result of your host (CPU flags, memory, free disk), your host's public IPv4
+address and port, the build checksums, your operator wallet's public address,
+your pool and your public consensus key and ADNL id. It holds no key, seed,
+mnemonic, vault file or password; the tool that builds it refuses to pack
+anything that looks like one, and the check here looks again. List it before
+you upload: `tar -tvf bundle-ext-NN.tar`.
+
 ## This repository is public
 
 Do not put in a report:
 
-- an IP address of any host (yours or anyone else's);
+- an IP address of any host (yours or anyone else's); a registration bundle is
+  the one exception, it carries your validator's public address;
 - a key, seed, mnemonic, password or token, or any part of a vault;
 - host names, provider account details or anything else you would not post in a
   public channel.
@@ -93,4 +127,10 @@ python3 tools/check_reports.py --root .
 from `main` on the pull request's files, which are read, never executed. A pull
 request can still change the workflow file itself, so before merging look at the
 list of changed files: an operator's pull request touches only its own
-`epoch9/ext-NN/` directory.
+`epoch9/ext-NN/` or `epoch10/ext-NN/` directory.
+
+`epoch10/seats.json` holds, per seat of the December 21 round, the operator
+label and the GitHub account its bundles are taken from. The check refuses a
+bundle from any other account, and a bundle that is not a small plain tar of
+regular files. Whether a bundle is accepted is the coordinator's intake
+(`testnet-coordinator.py intake` in tos-ops), not this check.
