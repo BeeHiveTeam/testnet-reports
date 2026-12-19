@@ -62,6 +62,10 @@
       "operator_label": "beehiveteam",
       "github": "BeeHiveTeam"
     },
+    "ext-20": {
+      "operator_label": "valiy87-validator",
+      "github": "13Tatana"
+    },
     "ext-21": {
       "operator_label": "nodesafe",
       "github": null

@@ -134,7 +134,7 @@ class BundleChecks(unittest.TestCase):
 
     def test_recorded_seats_file(self):
         seats = json.loads((ROOT / "epoch10" / "seats.json").read_text())["seats"]
-        self.assertEqual(len(seats), 16)
+        self.assertEqual(len(seats), 17)
         for node, entry in seats.items():
             self.assertRegex(node, r"^ext-\d\d$")
             self.assertEqual(set(entry), {"operator_label", "github"})
