@@ -9,7 +9,7 @@ its election ran on 2026-12-21), 2 = 2026-12-23, and so on.
 | ext-01 | |
 | ext-02 | consistent (pre-election host values not captured; handover confirmed by the coordinator in the pull request) |
 | ext-03 | |
-| ext-04 | |
+| ext-04 | consistent (pool balance and equal-weight stake match the chain; handover confirmed by the coordinator) |
 | ext-05 | |
 | ext-06 | |
 | ext-07 | |
