@@ -7,7 +7,7 @@ its election ran on 2026-12-21), 2 = 2026-12-23, and so on.
 | Seat | R1 (term 1) |
 | --- | --- |
 | ext-01 | |
-| ext-02 | |
+| ext-02 | consistent (pre-election host values not captured; handover confirmed by the coordinator in the pull request) |
 | ext-03 | |
 | ext-04 | |
 | ext-05 | |
