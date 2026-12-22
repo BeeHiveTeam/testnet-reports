@@ -1,70 +1,86 @@
 {
   "epoch": 10,
-  "note": "Seats of the December 21, 2026 public testnet and the GitHub account each seat's registration bundle is taken from: the account that filed the seat's Epoch 9 reports, or the one its operator named on Discord. null: no account on record yet.",
+  "note": "Seats of the December 21, 2026 public testnet and the GitHub account each seat's registration bundle is taken from: the account that filed the seat's Epoch 9 reports, or the one its operator named on Discord. null: no account on record yet. pool: the seat's staking pool on chain, present once the seat is onboarded; a cycle report must name it.",
   "seats": {
     "ext-01": {
       "operator_label": "2nh",
-      "github": "mjhmojthu"
+      "github": "mjhmojthu",
+      "pool": "-1:764b9a74fe5d1a90a60c4101f8e24988f33ee34248a46d66c73b097ba29ea6e4"
     },
     "ext-02": {
       "operator_label": "jackieluong",
-      "github": "tuanlga"
+      "github": "tuanlga",
+      "pool": "-1:aad54a7562ce2aa1556792b430480ba0698b141b854773793624536d0962ec15"
     },
     "ext-03": {
       "operator_label": "luctatio",
-      "github": "Leonardiae"
+      "github": "Leonardiae",
+      "pool": "-1:c5f3b2a7e7fb091ef1360c4b4f921b8eea36fe32b7a7be91f255021e939d3700"
     },
     "ext-04": {
       "operator_label": "utsa",
-      "github": "lesnikutsa"
+      "github": "lesnikutsa",
+      "pool": "-1:627a431e919ead2cf2ffeff88135c5134e01267012b856a68490fec328eae60e"
     },
     "ext-05": {
       "operator_label": "anode-team",
-      "github": "Voynitskiy"
+      "github": "Voynitskiy",
+      "pool": "-1:6a3f18c2558b314782a72df238fedb0c51513893a1e6f28a58de9e3c7c713058"
     },
     "ext-06": {
       "operator_label": "stingray",
-      "github": "MikhailRadusha"
+      "github": "MikhailRadusha",
+      "pool": "-1:07d34d6c428f8aec9780bb0d44ee5483b63579dd89bc093be021444d3852d792"
     },
     "ext-07": {
       "operator_label": "incentivedorg",
-      "github": "incentivedorg"
+      "github": "incentivedorg",
+      "pool": "-1:8cefb69c21d123eaf059d88129a5809734dfb1d8c404fdd8d46117ff77fce403"
     },
     "ext-08": {
       "operator_label": "nlz",
-      "github": "nataladazlata"
+      "github": "nataladazlata",
+      "pool": "-1:95c1ddbbaad96e57cc8553e2b17d6daa24058221293bea3cc324de7a133bf43b"
     },
     "ext-09": {
       "operator_label": "heronodevietnamese",
-      "github": "heronodevietnamese"
+      "github": "heronodevietnamese",
+      "pool": "-1:cda9a4d491aed79c4e30f136a8492be5bec9fb1f249132e0cfc9288a3db14acf"
     },
     "ext-10": {
       "operator_label": "meduza",
-      "github": "VeronaLa"
+      "github": "VeronaLa",
+      "pool": "-1:25a0a9e1134dd29a002c2f156084cfb5971fb36de84aa4b92976a600e73577c8"
     },
     "ext-11": {
       "operator_label": "nodeinvite",
-      "github": "NodeInvite"
+      "github": "NodeInvite",
+      "pool": "-1:6a2bcc4e74bd7a1df94e21b0dae793a217e3e2f99bdceda50e7c4d845f2f817e"
     },
     "ext-12": {
       "operator_label": "lazypenguin",
-      "github": "shpeht"
+      "github": "shpeht",
+      "pool": "-1:3a1a8e17f0bda0bfaa38c630520f45bffc588682b400452e39774610cc16faa2"
     },
     "ext-13": {
       "operator_label": "encipher",
-      "github": "encipher88"
+      "github": "encipher88",
+      "pool": "-1:f52ec0b739aae46dcc5dc97eab9e0dc4bacfba2aa7860ec66690b8cf5ddc944a"
     },
     "ext-16": {
       "operator_label": "khunchan",
-      "github": "khunchan"
+      "github": "khunchan",
+      "pool": "-1:04274124a78baeb2b93a4fc6fae0e1b743f6d32975b8e6477e0afcb188d9e07c"
     },
     "ext-18": {
       "operator_label": "beehiveteam",
-      "github": "BeeHiveTeam"
+      "github": "BeeHiveTeam",
+      "pool": "-1:a1667cf26b43de1f7e2fa73415f2f2f714a23c9011cc0feece49769e250f0e67"
     },
     "ext-20": {
       "operator_label": "valiy87-validator",
-      "github": "13Tatana"
+      "github": "13Tatana",
+      "pool": "-1:fbe9c1592b29daedfeadcc1b634bd2a8c97b7792d023a75cc2b4e87d58f0e157"
     },
     "ext-21": {
       "operator_label": "nodesafe",

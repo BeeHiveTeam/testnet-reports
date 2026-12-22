@@ -1,0 +1,24 @@
+# Epoch 10: reports received
+
+Kept by the coordinator. "Consistent" means the report's stake, handover and
+recovery statements agree with the chain. Terms: 1 = 2026-12-22 (UTC, from 00:00;
+its election ran on 2026-12-21), 2 = 2026-12-23, and so on.
+
+| Seat | R1 (term 1) |
+| --- | --- |
+| ext-01 | |
+| ext-02 | |
+| ext-03 | |
+| ext-04 | |
+| ext-05 | |
+| ext-06 | |
+| ext-07 | |
+| ext-08 | |
+| ext-09 | |
+| ext-10 | |
+| ext-11 | |
+| ext-12 | |
+| ext-13 | |
+| ext-16 | |
+| ext-18 | |
+| ext-20 | |

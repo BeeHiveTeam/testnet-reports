@@ -1,6 +1,9 @@
 #!/usr/bin/env python3
 """Check the cycle reports and registration bundles of this repository.
 
+Cycle reports: epoch9/ext-NN/ext-NN-Rn-report.md and, for the round that began
+on December 21, epoch10/ext-NN/ext-NN-Rn-report.md.
+
   check_reports.py --root DIR                    every report and bundle under DIR
   check_reports.py --root DIR --changed FILE     also apply the rules for an
                                                  operator's pull request; FILE
@@ -27,8 +30,10 @@ EPOCH_DIR = "epoch9"
 NAME = re.compile(r"^(ext-\d\d)-R([1-9]|1[0-9])-report\.md$")
 MAX_BYTES = 64 * 1024
 
-# Registration bundles of the round that follows: one tar per seat and stage.
+# The December 21 round: registration bundles, one tar per seat and stage, and
+# the seat's cycle reports, in the same directory.
 BUNDLE_DIR = "epoch10"
+REPORT_DIRS = (EPOCH_DIR, BUNDLE_DIR)
 BUNDLE = re.compile(r"^bundle-(ext-\d\d)(-final)?\.tar$")
 MAX_BUNDLE_BYTES = 512 * 1024
 MAX_BUNDLE_MEMBERS = 64
@@ -83,7 +88,7 @@ def find_secrets(text: str) -> list[str]:
     return found
 
 
-def check_report(path: Path, seats: dict[str, str]) -> list[str]:
+def check_report(path: Path, seats: dict[str, str], imported: frozenset[str] = IMPORTED) -> list[str]:
     errors = []
     match = NAME.match(path.name)
     if not match:
@@ -104,7 +109,7 @@ def check_report(path: Path, seats: dict[str, str]) -> list[str]:
         return errors + ["empty"]
     if seats[seat].lower() not in text.lower():
         errors.append(f"does not contain the pool address of {seat}")
-    if path.name not in IMPORTED:
+    if path.name not in imported:
         lines = [line.strip() for line in text.splitlines()]
         for field in FIELDS:
             values = [line.split(":", 1)[1].strip() for line in lines
@@ -172,7 +177,7 @@ def check_scope(changed: list[str], bundle_seats: dict[str, dict] | None = None,
     errors, seats = [], set()
     for name in changed:
         parts = Path(name).parts
-        if len(parts) == 3 and parts[0] == EPOCH_DIR and NAME.match(parts[2]):
+        if len(parts) == 3 and parts[0] in REPORT_DIRS and NAME.match(parts[2]):
             seats.add(parts[1])
         elif len(parts) == 3 and parts[0] == BUNDLE_DIR and BUNDLE.match(parts[2]):
             seats.add(parts[1])
@@ -187,7 +192,8 @@ def check_scope(changed: list[str], bundle_seats: dict[str, dict] | None = None,
                                   f"{recorded} only (this pull request is from {author or 'unknown'})")
         else:
             errors.append(f"{name}: an operator's pull request may only add or change "
-                          f"{EPOCH_DIR}/ext-NN/ext-NN-Rn-report.md or "
+                          f"{EPOCH_DIR}/ext-NN/ext-NN-Rn-report.md, "
+                          f"{BUNDLE_DIR}/ext-NN/ext-NN-Rn-report.md or "
                           f"{BUNDLE_DIR}/ext-NN/bundle-ext-NN.tar (or -final.tar)")
     if len(seats) > 1:
         errors.append(f"one pull request, one seat (found {', '.join(sorted(seats))})")
@@ -206,6 +212,9 @@ def main() -> int:
     # Seats and accounts come from the checker's own checkout, never from the pull request.
     bundle_seats_file = args.seats.parent / BUNDLE_DIR / "seats.json"
     bundle_seats = json.loads(bundle_seats_file.read_text())["seats"] if bundle_seats_file.is_file() else {}
+    # A seat of the December 21 round can report once its pool is on record.
+    round_pools = {seat: record["pool"] for seat, record in bundle_seats.items()
+                   if isinstance(record, dict) and record.get("pool")}
     failures = 0
     if args.changed:
         changed = [name for name in args.changed.read_bytes().decode("utf-8", "replace").split("\0") if name]
@@ -230,7 +239,10 @@ def main() -> int:
             print(f"FAIL {path.relative_to(args.root)}: not a regular file")
             failures += 1
             continue
-        errors = check_bundle(path, bundle_seats)
+        if NAME.match(path.name):
+            errors = check_report(path, round_pools, imported=frozenset())
+        else:
+            errors = check_bundle(path, bundle_seats)
         for error in errors:
             print(f"FAIL {path.relative_to(args.root)}: {error}")
         failures += len(errors)

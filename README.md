@@ -8,11 +8,12 @@ merges it. Reports count toward the acceptance items in
 ## File name
 
 ```text
-epoch9/ext-NN/ext-NN-Rn-report.md
+epoch10/ext-NN/ext-NN-Rn-report.md     the round that began on 2026-12-21
+epoch9/ext-NN/ext-NN-Rn-report.md      the round before it
 ```
 
 `ext-NN` is your seat. `n` is the **term the report covers**: `R1` for term 1
-(2026-12-06), `R2` for term 2, and so on. It is not the number of an acceptance
+(Epoch 10: the term that began 2026-12-22 00:00 UTC; Epoch 9: 2026-12-06), `R2` for term 2, and so on. It is not the number of an acceptance
 item. Example: `epoch9/ext-05/ext-05-R2-report.md`.
 
 One file per seat and term, so names never collide. To correct a report, open a
@@ -114,7 +115,7 @@ A merged report means "received and consistent with the chain". Whether a seat
 meets the acceptance criteria is decided at the end of the test, from all its
 reports and the coordinator's own records.
 
-[epoch9/STATUS.md](epoch9/STATUS.md) lists the reports received so far.
+[epoch10/STATUS.md](epoch10/STATUS.md) and [epoch9/STATUS.md](epoch9/STATUS.md) list the reports received so far.
 
 ## For maintainers
 
