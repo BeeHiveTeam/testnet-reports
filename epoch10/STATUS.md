@@ -17,7 +17,7 @@ its election ran on 2026-12-21), 2 = 2026-12-23, and so on.
 | ext-09 | |
 | ext-10 | consistent (pool in the term 1 validator set; key block and reported heads match the chain) |
 | ext-11 | |
-| ext-12 | |
+| ext-12 | consistent (pool in the term 1 validator set; key block matches the chain; the reported loss of signatures from the Dec 22 16:00 UTC sample on matches the chain and is still open) |
 | ext-13 | |
 | ext-16 | consistent (pool in the term 1 validator set; the eight reported heads match the chain; key block not captured by the operator, confirmed by the coordinator in the pull request) |
 | ext-18 | |
