@@ -6,7 +6,7 @@ its election ran on 2026-12-21), 2 = 2026-12-23, and so on.
 
 | Seat | R1 (term 1) |
 | --- | --- |
-| ext-01 | |
+| ext-01 | consistent (pool in the term 1 validator set; key block, the last term 1 block and reported heads match the chain) |
 | ext-02 | consistent (pre-election host values not captured; handover confirmed by the coordinator in the pull request) |
 | ext-03 | |
 | ext-04 | consistent (pool balance and equal-weight stake match the chain; handover confirmed by the coordinator) |
@@ -19,6 +19,6 @@ its election ran on 2026-12-21), 2 = 2026-12-23, and so on.
 | ext-11 | |
 | ext-12 | |
 | ext-13 | |
-| ext-16 | |
+| ext-16 | consistent (pool in the term 1 validator set; the eight reported heads match the chain; key block not captured by the operator, confirmed by the coordinator in the pull request) |
 | ext-18 | |
 | ext-20 | |
