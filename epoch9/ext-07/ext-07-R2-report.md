@@ -1,0 +1,11 @@
+Epoch and node name: epoch 9, ext-07
+Public pool address: -1:c86255beb606d698ad51c4fdf18346fe3259a50ef30e540c2abde8e2e4495536
+Election ID and observed UTC interval: 1796601600 (elections open 2026-12-06 12:00:00 UTC to close 2026-12-06 22:00:00 UTC; term 2 validation window 2026-12-07 00:00:00 UTC to 2026-12-08 00:00:00 UTC)
+Pre-election head, wallet balance, free disk, memory and restarts: pre-election pool_balance=10009.983095774 TOS, frozen_stake=10002.1788215 TOS, total_balance=20012.161917274 TOS at 2026-12-06 12:00:53 UTC; host disk/memory/NRestarts on vmi3755100: pending verification (run df -h, free -h, systemctl show tos-testnet-validator -p NRestarts on vmi3755100)
+Stake acceptance (result and public receipt or coordinator reference): PASS - stake=10002.1788215 TOS confirmed in elector for election_id=1796601600 at 2026-12-06 12:01:32 UTC (sender_addr=-1:c86255beb606d698ad51c4fdf18346fe3259a50ef30e540c2abde8e2e4495536, key_id=FBAtqN3u204/4BkvP1dDNaoihXzb4+t5dhqetSLNXlQ=, adnl=qW9nE7fYxVI4NOBYOdYNPNeYT2pe1B8RvVGlkvHOn0E=, pool_balance after stake=8.974848536 TOS, elections_stake=10002.1788215 TOS, total_stake=200043.57643 TOS across 20 participants)
+Handover (result, key-block ID, active term and membership): PASS - active validation term 2026-12-07 00:00:00 UTC to 2026-12-08 00:00:00 UTC for election_id=1796601600 with validator key_id=FBAtqN3u204/4BkvP1dDNaoihXzb4+t5dhqetSLNXlQ= (20 participants)
+Previous stake recovery (result and receipt, if due): PASS - term-2 stake recovery (amount=10352.591984896 TOS) observed at 2026-12-08 17:41:58 UTC when service resumed in draining mode
+Read check (UTC, successes/20, median/p95, first and last heads): NOT RUN - no 20-sample read check recorded for term 2
+Coordinated load window (if any, host observations before and after): NOT RUN - no coordinated load window in this term
+Incident or unresolved item: service stopped/restarted between 2026-12-06 and 2026-12-08 13:27:17 UTC; term-2 stake recovery of 10352.591984896 TOS triggered at 2026-12-08 17:41:58 UTC, with subsequent recover stake RPC errors observed on 2026-12-09 and 2026-12-10 before migration/re-run on new host
+Clock (check-clock.py line and its UTC time): PENDING - check-clock.py output not yet collected from host vmi3755100

@@ -1,0 +1,11 @@
+Epoch and node name: epoch 9, ext-08 (NLZ), term 7.
+Public pool address: -1:e9c210dbf288f9c7d5c0648f69596b5aeaff6f40f064e8fa67a2c684bc370465
+Election ID and observed UTC interval: 1797033600, Dec 11 12:00–22:00 UTC. Term 7: Dec 12 00:00 to Dec 13 00:00 UTC. Next election: 1797120000.
+Pre-election head, wallet balance, free disk, memory and restarts: Dec 12 11:52:01 UTC: head 959967, wallet 32.747062569 TOS, pool 2681.783565902 TOS, free disk 310 GiB, available RAM 56 GiB, database 67 GiB. Both services active; restart counters unchanged (0/1).
+Stake acceptance (result and public receipt or coordinator reference): PASS. Term-7 stake confirmed in PR #46, LT 1219070000007. Term-8 stake of 10002.1788215 TOS observed in the Elector on Dec 12 at 12:01:35 UTC; submission LT 1427584000003 confirmed in PR #46.
+Handover (result, key-block ID, active term and membership): PASS. Term-7 membership confirmed in PR #46, key block 890409. Term-8 key block 1027552, root hash 560AFBE15A61D9985980DA97615FE450A4EE4824F5BE480309D2D8408EF4AF02. Both chains signed candidates and notarize/finalize votes in catchains 2778–2779 after handover. Coordinator membership verification pending.
+Previous stake recovery (result and receipt, if due): PASS. Term-6 recovery of 10582.498937869 TOS confirmed in PR #46, Dec 12 12:00:16 UTC, LT 1427485000009.
+Read check (UTC, successes/20, median/p95, first and last heads): PASS. PRE Dec 12 23:52:01 UTC: 20/20, 1.01/1.39 ms, heads 1026690 -> 1026726. POST Dec 13 00:08:03 UTC: 20/20, 0.99/1.27 ms, heads 1028565 -> 1028605. No backward movement.
+Coordinated load window (if any, host observations before and after): NOT RUN; no coordinated load window recorded.
+Incident or unresolved item: No new service restarts. PRE/POST handshake timeouts: 2587/2487; stream size limit errors: 0/22 (retained log windows). UDP buffer error counters unchanged across handover; QUIC socket drops 0. Dec 13 10:25 UTC follow-up: 2191 handshake timeouts, zero stream size limit errors, five additional host-wide UDP send buffer errors over 60 seconds. Both chains continued signing.
+Clock (check-clock.py line and its UTC time): 2026-12-12T11:52:01Z — clock ok: ntpd with 1 selected source, offset -0.063 ms (local minus NTP, limit 100 ms), NTPSynchronized=yes. PRE: -0.092 ms; POST: +0.233 ms. All checks synchronized.

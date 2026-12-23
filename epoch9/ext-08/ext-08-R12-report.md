@@ -1,0 +1,11 @@
+Epoch and node name: epoch 9, ext-08 (NLZ), term 12.
+Public pool address: -1:e9c210dbf288f9c7d5c0648f69596b5aeaff6f40f064e8fa67a2c684bc370465
+Election ID and observed UTC interval: 1797465600, Dec 16 12:00–22:00 UTC. Term 12: Dec 17 00:00 to Dec 18 00:00 UTC.
+Pre-election head, wallet balance, free disk, memory and restarts: Dec 17 11:52 UTC: head 1757287, wallet 25.48799133 TOS, pool 5672.965123782 TOS, free disk 309 GiB, available RAM 56 GiB, DB 67 GiB. Service restart counters unchanged (0/1).
+Stake acceptance (result and public receipt or coordinator reference): PASS. Term-12 stake confirmed in PR #91, LT 2271647000003. Term-13 stake of 10002.1788215 TOS observed in Elector on Dec 17 at 12:01:29 UTC.
+Handover (result, key-block ID, active term and membership): PASS. Term-12 membership confirmed in PR #91. Term-13 key block 1842341, root hash A9AD93BED48C27936FBB2691F0EB6A2337971D04112055B05023A4266573F729. Coordinator confirmed ext-08 in the final set of 18 validators. Both chains signed candidates and consensus votes after handover.
+Previous stake recovery (result and receipt, if due): Term-10 recovery confirmed in PR #91, LT 2271550000007. PENDING term-11 receipt: recovery request for 10610.100835939 TOS sent Dec 17 at 12:00:09 UTC.
+Read check (UTC, successes/20, median/p95, first and last heads): PASS. PRE Dec 17 23:52: 20/20, 0.95/1.68 ms, heads 1841417 -> 1841457. POST Dec 18 00:08: 20/20, 0.95/2.07 ms, heads 1843296 -> 1843335. No backward movement.
+Coordinated load window (if any, host observations before and after): NOT RUN.
+Incident or unresolved item: No unplanned restarts observed. PRE/POST handshake timeouts: 5183/4989; stream size limit errors: 0/1005. UDP buffer error counters unchanged across PRE/POST; QUIC socket drops 0. Dec 18 follow-up: stream size errors increased to 9000 in the retained log window; both chains continued signing. New elections disabled and elections service restarted at 07:43 UTC as instructed. Validator untouched; both services active.
+Clock (check-clock.py line and its UTC time): 2026-12-17T11:52:00Z — clock ok: ntpd with 1 selected source, offset -0.048 ms (local minus NTP, limit 100 ms), NTPSynchronized=yes. PRE: +0.375 ms; POST: +0.385 ms.

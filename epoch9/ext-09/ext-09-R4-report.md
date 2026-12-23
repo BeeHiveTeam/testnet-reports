@@ -1,0 +1,11 @@
+Epoch and node name: epoch 9, ext-09
+Public pool address: -1:4eca7fd82bbb79c10a8d4fb8928044205158de4f293456c5b31c133d8d13a1a7
+Election ID and observed UTC interval: 1796774400 (elections open 2026-12-08 12:00:00 UTC to close 2026-12-08 22:00:00 UTC; term 4 validation window 2026-12-09 00:00:00 UTC to 2026-12-10 00:00:00 UTC)
+Pre-election head, wallet balance, free disk, memory and restarts: observed during open election at 2026-12-08 18:55:20 UTC: frozen_stake=10002.1788215 TOS, pool_balance=696.52448457 TOS, elections_stake=10002.1788215 TOS, total_balance=20700.88212757 TOS; host metrics at check: 890G free disk, 14Gi available memory, NRestarts=0 on tos-testnet-validator
+Stake acceptance (result and public receipt or coordinator reference): PASS - stake=10002.1788215 TOS confirmed in elector for election_id=1796774400 at 2026-12-08 18:55:20 UTC (sender_addr=-1:4eca7fd82bbb79c10a8d4fb8928044205158de4f293456c5b31c133d8d13a1a7, key_id=eIeCaaQnXg4FO+HuiWYpyDFjxVmwvlP43IZ4erOvsAM=, adnl=5+yIRsG0A6sWZQLBB/NtlnxjnDS8TjYXXe6Po2hoQ8o=, total_stake=160034.861144 TOS across 16 participants)
+Handover (result, key-block ID, active term and membership): PASS - entered active validation term 2026-12-09 00:00:00 UTC to 2026-12-10 00:00:00 UTC for election_id=1796774400 with validator key_id=eIeCaaQnXg4FO+HuiWYpyDFjxVmwvlP43IZ4erOvsAM= (16 participants; term stake subsequently recovered at 2026-12-09 12:00:40Z for 10622.877856925 TOS)
+Previous stake recovery (result and receipt, if due): PASS - prior term-3 stake recovered before election 1796774400 participation (post-term-4 recovery also verified at 2026-12-09 12:00:40Z for 10622.877856925 TOS, pool lt 799729000007)
+Read check (UTC, successes/20, median/p95, first and last heads): NOT RUN - no 20-sample read check recorded for term 4 (full node verified at seqno 955332 on 2026-12-12)
+Coordinated load window (if any, host observations before and after): NOT RUN - no coordinated load window in this term
+Incident or unresolved item: none (ELECTION_FEE_RUNWAY_LOW warning noted at 2026-12-08 18:55:20 UTC with balance_nanotos=4601422716; validation and recovery completed normally)
+Clock (check-clock.py line and its UTC time): PASS - clock ok: ntpd with 1 selected source, offset +0.866 ms (local minus NTP, limit 100 ms), NTPSynchronized=yes (2026-12-12 11:02:32 UTC)
